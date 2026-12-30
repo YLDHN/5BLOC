@@ -1,0 +1,25 @@
+{
+  "name": "paddock-mercato",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DApp Ethereum : mercato de pilotes moto inventes (projet 5BLOC)",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat test --coverage",
+    "test:seeds": "scripts/fuzz-seeds.sh 20",
+    "node": "hardhat node --port 8545"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.7",
+    "@types/node": "^26.6.12",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.7",
+    "hardhat": "^3.25.0",
+    "typescript": "^7.1.2",
+    "viem": "^2.58.14"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1"
+  }
+}

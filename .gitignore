@@ -1,0 +1,15 @@
+node_modules/
+.env
+artifacts/
+cache/
+coverage/
+types/
+ignition/deployments/chain-31337/
+frontend/dist/
+.DS_Store
+ipfs/build/
+frontend/public/deployment*.json
+frontend/test-results/
+frontend/playwright-report/
+frontend/node_modules/
+deployments/*.json
